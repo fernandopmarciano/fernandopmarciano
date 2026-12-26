@@ -3,45 +3,41 @@
 **Data Scientist & AI Engineer** | Rio de Janeiro, Brasil
 *M.Sc. em Engenharia Elétrica (IA & Machine Learning) [COPPE - UFRJ] · Bacharelado em Física [UERJ]*
 
-> 📂 **Portfólio com estudo de caso e resultados:** [github.com/fernandopmarciano/Portfolio](https://github.com/fernandopmarciano/Portfolio)
+> 📂 **Portfólio com resultados:** [github.com/fernandopmarciano/Portfolio](https://github.com/fernandopmarciano/Portfolio)
 
 ---
 
-## O que eu faço
+## Resumo
 
-**Machine Learning & Deep Learning** — Classificação, NLP, visão computacional e séries temporais.
+**Machine Learning & Deep Learning** — Classificação, NLP, Visão Computacional e Séries Temporais.
 
-**Sistemas de IA local** — Assistentes e agentes com LLMs rodando no próprio hardware, RAG híbrido e síntese de voz: privacidade e custo zero de API.
-
-**Plataforma de IA full-stack** — Plataformas completas com chatbots inteligentes, Text-to-Speech, autenticação e conformidade LGPD.
+**Sistemas de IA local** — Assistentes e agentes com LLMs rodando no próprio hardware, RAG híbrido e síntese de voz: privacidade LGPD e custo zero de API.
 
 ---
 
 ## Projetos em destaque
 
-### 🤖 AVTP — Assistente Virtual Totalmente Privado
-> Assistente de IA conversacional rodando 100% no hardware local — LLM, RAG, voz e 30+ tools criadas, sem cloud e sem custo de API.
+### AVTP — Assistente Virtual Totalmente Privado
+> Assistente de IA rodando 100% no hardware local — LLM, RAG, defesa contra prompt injection, voz e tools desenvolvidas, sem cloud e sem custo de API.
 
-- LLM local servido com llama.cpp/Vulkan numa RX 6600 (8 GB) [ :( ], RAG híbrido, interface voice-first e defesa contra prompt injection.
+- LLM local servido com llama.cpp/Vulkan em uma placa de vídeo RX 6600 (8 GB). [ :( ]
 
 **Destaques de engenharia:**
 - TTFT **~32–140 ms** e **~37 tok/s** em GPU de consumo (RX 6600);
 - **Speculative decoding** com ganho de **+40,9%** na produção de tok/s;
-- **~975 testes** (E2E, smoke test e de segurança);
+- **~975 testes** E2E, smoke test e de segurança;
 - Custo operacional **R$ 0/mês** (tudo local).
 
-### 💬 Hermes — Assistente Pessoal no Telegram
+### Hermes — Assistente Pessoal no Telegram
 > Agente pessoal operando 24/7 com controle financeiro, agenda e automações.
+- 12 skills e 8 cron jobs.
 
-- 12 skills, 8 cron jobs e 124 testes E2E.
-
-### 🚀 FM IA Solutions — Plataforma de IA
+### FM IA Solutions — Plataforma de IA
 > Site completo com chatbot inteligente (LLM), Text-to-Speech e painel administrativo.
-
-- Chatbot com streaming em tempo real, rate limiting progressivo e armazenamento de conversas;
+- Chatbot com streaming em tempo real, rate limiting progressivo e log de conversas;
 - Text-to-Speech com Google Cloud WaveNet (voz natural pt-BR);
 - Arquitetura server-side para proteção de API keys;
-- LGPD compliant.
+- Segue LGPD.
 
 ---
 
@@ -62,7 +58,7 @@
 
 ## Stack
 
-**ML / DL:** Python, PyTorch, scikit-learn, TensorFlow , XGBoost, Hugging Face, FAISS
+**ML / DL:** Python, PyTorch, scikit-learn, TensorFlow, XGBoost, Hugging Face, FAISS
 
 **IA local:** llama.cpp, Vulkan, speculative decoding, RAG híbrido, quantização GGUF
 
