@@ -24,7 +24,7 @@
 
 **Destaques de engenharia:**
 - TTFT **~32–140 ms** e **~37 tok/s** em GPU de consumo (RX 6600);
-- **Speculative decoding** com ganho de **+40,9%** na produção de tok/s;
+- **Speculative decoding** com ganho de **+33,1% ± 3,2%** em tok/s, em tarefas com ferramentas (IC 95%);
 - **~975 testes** E2E, smoke test e de segurança;
 - Custo operacional **R$ 0/mês** (tudo local).
 
@@ -45,14 +45,14 @@
 
 | Projeto | Área | Stack | Resultado |
 |---------|------|-------|-----------|
-| **Market Forecast** | Séries temporais / Finanças | Stacking Ensemble, Time-Series CV | 60,2% acc (±1,4%), Sharpe 2,31, +1368% retorno (IBOVESPA 2017–2024) |
-| **Fraud Detection** | Classificação desbalanceada | Random Forest, XGBoost, LightGBM | RF PR-AUC 0,9987 (PaySim Kaggle database, 6,3M transações, 0,13% de fraude) |
-| **Logo Forgery Detection** | Computer Vision | Siamese Networks, EfficientNetV2-S, FAISS | AUC-ROC 0,97, Recall@1 0,95 (FlickrLogos-27 Kaggle database) |
-| **NLP Sentiment** | NLP / Finanças | TF-IDF → Word2Vec → BERT → FinBERT | 4 níveis comparados no Financial PhraseBank Kaggle database (4.846 sentenças, 3 classes) |
-| **Rocket Landing RL** | Reinforcement Learning | simulação 6DOF criada do zero, Neuroevolução (GA), Gymnasium | Pouso autônomo, currículo de 8 fases, 353 testes |
-| **Pokémon TCG Agent** | Agentes / Metodologia de medição | Python, engine cabt, replicatas com IC 95%, teste de Welch | Pokémon TCG AI Battle Challenge (trilha Strategy, encerrada em 13/09/2026): 37 pp de vitória atribuídos ao agente pertenciam às cartas; sem política dos dois lados, a lista sozinha vence 89,2% [88,0; 90,2] |
+| **Market Forecast** | Séries temporais / Finanças | CatBoost, Optuna, Time-Series CV | Direção do IBOVESPA correta em 59,5% ± 2,1% dos dias; com filtro de operações, Sharpe 2,45 ± 0,66 (backtest 2017–2024) |
+| **Fraud Detection** | Classificação desbalanceada | Random Forest, XGBoost, LightGBM | RF PR-AUC 0,9987 ± 0,0037 (PaySim Kaggle database, 6,3M transações, 0,13% de fraude) |
+| **Logo Forgery Detection** | Computer Vision | Siamese Networks, EfficientNetV2-S, FAISS | AUC-ROC 0,957 ± 0,020, Recall@1 94,4% ± 1,4% (FlickrLogos-27 Kaggle database) |
+| **NLP Sentiment** | NLP / Finanças | TF-IDF → Word2Vec → BERT → FinBERT | FinBERT ajustado: 93,8% ± 1,8% de acurácia, contra 83,1% ± 3,0% do SVM com TF-IDF (Financial PhraseBank Kaggle database, 4.846 sentenças, 3 classes) |
+| **Rocket Landing RL** | Reinforcement Learning | simulação criada do zero, PPO multitarefa, Gymnasium | Sucesso de 99,72% ± 0,03% em 12 desafios, contra 99,93% ± 0,02% do controlador clássico |
+| **Pokémon TCG Agent** | Agentes / Metodologia de medição | Python, engine cabt, replicatas com IC 95%, teste de Welch | Pokémon TCG AI Battle Challenge (trilha Strategy, encerrada em 13/09/2026): 37 pp de vitória atribuídos ao agente pertenciam às cartas; sem política dos dois lados, a lista sozinha vence 89,2% ± 1,2% |
 
-> Resultados de backtest/simulação são educacionais e não constituem recomendação de investimento.
+> ± é a margem do IC 95%. Resultados de backtest/simulação são educacionais e não constituem recomendação de investimento.
 
 ---
 
@@ -72,5 +72,5 @@
 
 ## Contato
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-fernandopmarciano-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fernandomarciano/)
-[![Email](https://img.shields.io/badge/Email-fe.pmarciano%40gmail.com.br-EA4335?logo=gmail&logoColor=white)](mailto:fe.pmarciano@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-fernandomarciano-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fernandomarciano/)
+[![Email](https://img.shields.io/badge/Email-fe.pmarciano%40gmail.com-EA4335?logo=gmail&logoColor=white)](mailto:fe.pmarciano@gmail.com)
