@@ -1,5 +1,7 @@
 # Fernando Marciano
 
+🇧🇷 **Português**  ·  🇬🇧 [English](README.en.md)
+
 **Data Scientist & AI Engineer** | Rio de Janeiro, Brasil
 *M.Sc. em Engenharia Elétrica (IA & Machine Learning) [COPPE - UFRJ] · Bacharelado em Física [UERJ]*
 
