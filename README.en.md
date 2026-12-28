@@ -25,14 +25,14 @@
 - Local LLM served with llama.cpp/Vulkan on an RX 6600 graphics card (8 GB). [ :( ]
 
 **Engineering highlights:**
-- TTFT of **~32–140 ms** and **~37 tok/s** on a consumer GPU (RX 6600);
-- **Speculative decoding** with a gain of **+33.1% ± 3.2%** in tok/s, on tool-calling tasks (95% CI);
-- **~975 tests**: E2E, smoke and security;
-- Operating cost of **R$ 0/month** (everything local).
+- Qwen3-8B at **34.85 ± 0.03 tok/s** on a consumer GPU (RX 6600);
+- **Speculative decoding** with a gain of **+33.1% ± 3.0%** in tok/s, on tool-calling tasks (measured with Qwen2.5-7B);
+- **1,511 automated tests**, including prompt injection defense;
+- No paid AI API: only energy, estimated at **R$ 8/month**.
 
 ### Hermes — Personal Assistant on Telegram
 > Personal agent running 24/7 with expense tracking, calendar and automations.
-- 12 skills and 8 cron jobs.
+- 12 skills, 8 cron jobs and 118 of 124 E2E tests passing.
 
 ### FM IA Solutions — AI Platform
 > Complete website with an LLM chatbot, Text-to-Speech and an admin panel.
@@ -47,20 +47,23 @@
 
 | Project | Area | Stack | Result |
 |---------|------|-------|--------|
-| **Market Forecast** | Time series / Finance | CatBoost, Optuna, Time-Series CV | IBOVESPA direction correct on 59.5% ± 2.1% of days; with trade filtering, Sharpe 2.45 ± 0.66 (backtest 2017–2024) |
-| **Fraud Detection** | Imbalanced classification | Random Forest, XGBoost, LightGBM | RF PR-AUC 0.9987 ± 0.0037 (PaySim Kaggle database, 6.3M transactions, 0.13% fraud) |
-| **Logo Forgery Detection** | Computer Vision | Siamese Networks, EfficientNetV2-S, FAISS | AUC-ROC 0.957 ± 0.020, Recall@1 94.4% ± 1.4% (FlickrLogos-27 Kaggle database) |
-| **NLP Sentiment** | NLP / Finance | TF-IDF → Word2Vec → BERT → FinBERT | Fine-tuned FinBERT: 93.8% ± 1.8% accuracy, against 83.1% ± 3.0% for SVM with TF-IDF (Financial PhraseBank Kaggle database, 3,453 sentences, 3 classes) |
-| **Rocket Landing RL** | Reinforcement Learning | simulation built from scratch, multitask PPO, Gymnasium | Success rate of 99.72% ± 0.03% on 12 challenges, against 99.93% ± 0.02% for the classical controller |
-| **Pokémon TCG Agent** | Agents / Measurement methodology | Python, cabt engine, replicates with 95% CI, Welch's test | Pokémon TCG AI Battle Challenge (Strategy track, closed on September 13, 2026): 37 pp of win rate attributed to the agent belonged to the cards; with no policy on either side, the deck list alone wins 89.2% ± 1.2% |
+| **Master's Dissertation (collaboration with ATLAS/CERN)** | Semi-supervised learning / Particle physics | PCA, Kohonen self-organizing map, K-Means | ["Semi-supervised learning for offline filtering in a low-resolution region of a finely segmented calorimeter"](https://github.com/fernandopmarciano/Portfolio/blob/main/dissertacao-mestrado/README.en.md): offline electron filtering with LHC collision data |
+| **Market Forecast** | Time series / Finance | XGBoost, LightGBM, CatBoost, walk-forward | Under re-evaluation |
+| **Fraud Detection** | Imbalanced classification | Random Forest, XGBoost, LightGBM | PR-AUC: test 0.439 ± 0.022; validation 0.508 ± 0.013 |
+| **Logo Forgery Detection** | Computer Vision | Siamese Networks, EfficientNetV2-S, FAISS | Brand recognition: AUC-ROC 0.957 ± 0.012; Recall@1 94.22% ± 2.80% |
+| **NLP Sentiment** | NLP / Finance | TF-IDF → Word2Vec → BERT → FinBERT | Accuracy: test 92.94% ± 0.88%; validation 93.52% ± 0.31%; external validation 75.20% ± 0.52% |
+| **Rocket Landing RL** | Reinforcement Learning | simulation built from scratch, multitask PPO, Gymnasium | Success rate of 99.84% on 11 challenges. [Play in the browser](https://fernandopmarciano.github.io/Portfolio/rocket-landing-rl/simulador/web/) |
+| **Pokémon TCG Agent** | Agents / Measurement methodology | Python, cabt engine, replicates, Welch's test | The deck list alone wins 89.2% of the matches |
 
-> ± is the margin of the 95% CI. Backtest/simulation results are educational and are not investment advice.
+> Backtest/simulation results are educational and are not investment advice.
 
 ---
 
 ## Stack
 
-**ML / DL:** Python, PyTorch, scikit-learn, TensorFlow, XGBoost, Hugging Face, FAISS
+**ML / DL:** Python, PyTorch, scikit-learn, TensorFlow, XGBoost, LightGBM, CatBoost, Hugging Face, FAISS
+
+**Reinforcement learning:** PPO, Gymnasium, Stable-Baselines3, genetic algorithms
 
 **Local AI:** llama.cpp, Vulkan, speculative decoding, hybrid RAG, GGUF quantization
 
