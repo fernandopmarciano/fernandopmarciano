@@ -37,13 +37,13 @@
 
 | Project | Area | Stack | Result |
 |---------|------|-------|--------|
-| **Master's Dissertation (collaboration with ATLAS/CERN)** | Semi-supervised learning / Particle physics | PCA, Kohonen self-organizing map, K-Means | ["Semi-supervised learning for offline filtering in a low-resolution region of a finely segmented calorimeter"](https://github.com/fernandopmarciano/Portfolio/blob/main/dissertacao-mestrado/README.en.md) |
-| **Market Forecast** | Time series / Finance | XGBoost, LightGBM, CatBoost, walk-forward | Under re-evaluation |
-| **Fraud Detection** | Imbalanced classification | Random Forest, XGBoost, LightGBM | PR-AUC: test 0.439 ± 0.022; validation 0.508 ± 0.013 |
-| **Logo Forgery Detection** | Computer Vision | Siamese Networks, EfficientNetV2-S, FAISS | Brand recognition: AUC-ROC 0.957 ± 0.012; Recall@1 94.22% ± 2.80% |
-| **NLP Sentiment** | NLP / Finance | TF-IDF → Word2Vec → BERT → FinBERT | Accuracy: test 92.94% ± 0.88%; validation 93.52% ± 0.31%; external validation 75.20% ± 0.52% |
-| **Rocket Landing RL** | Reinforcement Learning | simulation built from scratch, multitask PPO, Gymnasium | Success rate of 99.84% on 11 challenges. [Play in the browser](https://fernandopmarciano.github.io/Portfolio/rocket-landing-rl/simulador/web/) |
-| **Pokémon TCG Agent** | Agents / Measurement methodology | Python, cabt engine, replicates, Welch's test | The deck list alone wins 89.2% of the matches |
+| [**Master's Dissertation (collaboration with ATLAS/CERN)**](https://github.com/fernandopmarciano/Portfolio/blob/main/dissertacao-mestrado/README.en.md) | Semi-supervised learning / Particle physics | PCA, Kohonen self-organizing map, K-Means | ["Semi-supervised learning for offline filtering in a low-resolution region of a finely segmented calorimeter"](https://github.com/fernandopmarciano/Portfolio/blob/main/dissertacao-mestrado/README.en.md) |
+| [**Market Forecast**](https://github.com/fernandopmarciano/Portfolio/tree/main/market-forecast) | Time series / Finance | XGBoost, LightGBM, CatBoost, walk-forward | Under re-evaluation |
+| [**Fraud Detection**](https://github.com/fernandopmarciano/Portfolio/blob/main/fraud-detection/README.en.md) | Imbalanced classification | Random Forest, XGBoost, LightGBM | PR-AUC: test 0.439 ± 0.022; validation 0.508 ± 0.013 |
+| [**Logo Forgery Detection**](https://github.com/fernandopmarciano/Portfolio/tree/main/logo-forgery-detection) | Computer Vision | Siamese Networks, EfficientNetV2-S, FAISS | Brand recognition: AUC-ROC 0.957 ± 0.012; Recall@1 94.22% ± 2.80% |
+| [**NLP Sentiment**](https://github.com/fernandopmarciano/Portfolio/tree/main/nlp-sentiment) | NLP / Finance | TF-IDF → Word2Vec → BERT → FinBERT | Accuracy: test 92.94% ± 0.88%; validation 93.52% ± 0.31%; external validation 75.20% ± 0.52% |
+| [**Rocket Landing RL**](https://github.com/fernandopmarciano/Portfolio/blob/main/rocket-landing-rl/README.en.md) | Reinforcement Learning | simulation built from scratch, multitask PPO, Gymnasium | Success rate of 99.84% on 11 challenges. [Play in the browser](https://fernandopmarciano.github.io/Portfolio/rocket-landing-rl/simulador/web/) |
+| [**Pokémon TCG Agent**](https://github.com/fernandopmarciano/Portfolio/tree/main/pokemon-tcg-agent) | Agents / Measurement methodology | Python, cabt engine, replicates, Welch's test | The deck list alone wins 89.2% of the matches |
 
 ---
 
