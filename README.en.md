@@ -13,7 +13,7 @@
 
 **Machine Learning & Deep Learning** — Classification, NLP, Computer Vision and Time Series.
 
-**Local AI systems** — LLM assistants and agents running on the user's own hardware, hybrid RAG and speech synthesis: privacy under the LGPD (Brazilian data protection law) and zero API cost.
+**AI systems** — Assistants and agents with LLMs, RAG, speech synthesis, LGPD (Brazilian data protection law) and API cost.
 
 ---
 
@@ -21,24 +21,14 @@
 
 ### AVTP — Fully Private Virtual Assistant
 > AI assistant running 100% on local hardware — LLM, RAG, prompt injection defense, voice and custom tools, with no cloud and no API cost.
-
-- Local LLM served with llama.cpp/Vulkan on an RX 6600 graphics card (8 GB). [ :( ]
-
-**Engineering highlights:**
-- Qwen3-8B at **34.85 ± 0.03 tok/s** on a consumer GPU (RX 6600);
-- **Speculative decoding** with a gain of **+33.1% ± 3.0%** in tok/s, on tool-calling tasks (measured with Qwen2.5-7B);
-- **1,511 automated tests**, including prompt injection defense;
-- No paid AI API: only energy, estimated at **R$ 8/month**.
+- Local LLM served with llama.cpp/Vulkan on an RX 6600 graphics card (8 GB). :(
 
 ### Hermes — Personal Assistant on Telegram
-> Personal agent running 24/7 with expense tracking, calendar and automations.
-- 12 skills, 8 cron jobs and 118 of 124 E2E tests passing.
+> Personal agent running 24/7 with expense tracking, calendar, automations, skills and jobs.
 
 ### FM IA Solutions — AI Platform
 > Complete website with an LLM chatbot, Text-to-Speech and an admin panel.
 - Chatbot with real-time streaming, progressive rate limiting and conversation logs;
-- Text-to-Speech with Google Cloud WaveNet (natural pt-BR voice);
-- Server-side architecture to protect API keys;
 - LGPD compliant.
 
 ---
@@ -47,15 +37,13 @@
 
 | Project | Area | Stack | Result |
 |---------|------|-------|--------|
-| **Master's Dissertation (collaboration with ATLAS/CERN)** | Semi-supervised learning / Particle physics | PCA, Kohonen self-organizing map, K-Means | ["Semi-supervised learning for offline filtering in a low-resolution region of a finely segmented calorimeter"](https://github.com/fernandopmarciano/Portfolio/blob/main/dissertacao-mestrado/README.en.md): offline electron filtering with LHC collision data |
+| **Master's Dissertation (collaboration with ATLAS/CERN)** | Semi-supervised learning / Particle physics | PCA, Kohonen self-organizing map, K-Means | ["Semi-supervised learning for offline filtering in a low-resolution region of a finely segmented calorimeter"](https://github.com/fernandopmarciano/Portfolio/blob/main/dissertacao-mestrado/README.en.md) |
 | **Market Forecast** | Time series / Finance | XGBoost, LightGBM, CatBoost, walk-forward | Under re-evaluation |
 | **Fraud Detection** | Imbalanced classification | Random Forest, XGBoost, LightGBM | PR-AUC: test 0.439 ± 0.022; validation 0.508 ± 0.013 |
 | **Logo Forgery Detection** | Computer Vision | Siamese Networks, EfficientNetV2-S, FAISS | Brand recognition: AUC-ROC 0.957 ± 0.012; Recall@1 94.22% ± 2.80% |
 | **NLP Sentiment** | NLP / Finance | TF-IDF → Word2Vec → BERT → FinBERT | Accuracy: test 92.94% ± 0.88%; validation 93.52% ± 0.31%; external validation 75.20% ± 0.52% |
 | **Rocket Landing RL** | Reinforcement Learning | simulation built from scratch, multitask PPO, Gymnasium | Success rate of 99.84% on 11 challenges. [Play in the browser](https://fernandopmarciano.github.io/Portfolio/rocket-landing-rl/simulador/web/) |
 | **Pokémon TCG Agent** | Agents / Measurement methodology | Python, cabt engine, replicates, Welch's test | The deck list alone wins 89.2% of the matches |
-
-> Backtest/simulation results are educational and are not investment advice.
 
 ---
 
