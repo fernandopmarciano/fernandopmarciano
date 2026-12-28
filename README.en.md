@@ -2,13 +2,10 @@
 
 🇧🇷 [Português](README.md)  ·  🇬🇧 **English**
 
-![Python](https://img.shields.io/badge/Python-3.9+-blue?logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-2.0+-ee4c2c?logo=pytorch&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-Keras-FF6F00?logo=tensorflow&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-1.0+-f7931e?logo=scikit-learn&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-16-000?logo=next.js&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-20+-339933?logo=node.js&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-2.0+-ee4c2c?logo=pytorch&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3.9+-blue?logo=python&logoColor=white)
 
 **Data Scientist & AI Engineer** | Rio de Janeiro, Brazil
 *M.Sc. in Electrical Engineering (AI & Machine Learning) [COPPE - UFRJ] · B.Sc. in Physics [UERJ]*
