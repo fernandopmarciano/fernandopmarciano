@@ -50,7 +50,7 @@
 | **Market Forecast** | Time series / Finance | CatBoost, Optuna, Time-Series CV | IBOVESPA direction correct on 59.5% ± 2.1% of days; with trade filtering, Sharpe 2.45 ± 0.66 (backtest 2017–2024) |
 | **Fraud Detection** | Imbalanced classification | Random Forest, XGBoost, LightGBM | RF PR-AUC 0.9987 ± 0.0037 (PaySim Kaggle database, 6.3M transactions, 0.13% fraud) |
 | **Logo Forgery Detection** | Computer Vision | Siamese Networks, EfficientNetV2-S, FAISS | AUC-ROC 0.957 ± 0.020, Recall@1 94.4% ± 1.4% (FlickrLogos-27 Kaggle database) |
-| **NLP Sentiment** | NLP / Finance | TF-IDF → Word2Vec → BERT → FinBERT | Fine-tuned FinBERT: 93.8% ± 1.8% accuracy, against 83.1% ± 3.0% for SVM with TF-IDF (Financial PhraseBank Kaggle database, 4,846 sentences, 3 classes) |
+| **NLP Sentiment** | NLP / Finance | TF-IDF → Word2Vec → BERT → FinBERT | Fine-tuned FinBERT: 93.8% ± 1.8% accuracy, against 83.1% ± 3.0% for SVM with TF-IDF (Financial PhraseBank Kaggle database, 3,453 sentences, 3 classes) |
 | **Rocket Landing RL** | Reinforcement Learning | simulation built from scratch, multitask PPO, Gymnasium | Success rate of 99.72% ± 0.03% on 12 challenges, against 99.93% ± 0.02% for the classical controller |
 | **Pokémon TCG Agent** | Agents / Measurement methodology | Python, cabt engine, replicates with 95% CI, Welch's test | Pokémon TCG AI Battle Challenge (Strategy track, closed on September 13, 2026): 37 pp of win rate attributed to the agent belonged to the cards; with no policy on either side, the deck list alone wins 89.2% ± 1.2% |
 

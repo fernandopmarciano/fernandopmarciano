@@ -50,7 +50,7 @@
 | **Market Forecast** | Séries temporais / Finanças | CatBoost, Optuna, Time-Series CV | Direção do IBOVESPA correta em 59,5% ± 2,1% dos dias; com filtro de operações, Sharpe 2,45 ± 0,66 (backtest 2017–2024) |
 | **Fraud Detection** | Classificação desbalanceada | Random Forest, XGBoost, LightGBM | RF PR-AUC 0,9987 ± 0,0037 (PaySim Kaggle database, 6,3M transações, 0,13% de fraude) |
 | **Logo Forgery Detection** | Computer Vision | Siamese Networks, EfficientNetV2-S, FAISS | AUC-ROC 0,957 ± 0,020, Recall@1 94,4% ± 1,4% (FlickrLogos-27 Kaggle database) |
-| **NLP Sentiment** | NLP / Finanças | TF-IDF → Word2Vec → BERT → FinBERT | FinBERT ajustado: 93,8% ± 1,8% de acurácia, contra 83,1% ± 3,0% do SVM com TF-IDF (Financial PhraseBank Kaggle database, 4.846 sentenças, 3 classes) |
+| **NLP Sentiment** | NLP / Finanças | TF-IDF → Word2Vec → BERT → FinBERT | FinBERT ajustado: 93,8% ± 1,8% de acurácia, contra 83,1% ± 3,0% do SVM com TF-IDF (Financial PhraseBank Kaggle database, 3.453 sentenças, 3 classes) |
 | **Rocket Landing RL** | Reinforcement Learning | simulação criada do zero, PPO multitarefa, Gymnasium | Sucesso de 99,72% ± 0,03% em 12 desafios, contra 99,93% ± 0,02% do controlador clássico |
 | **Pokémon TCG Agent** | Agentes / Metodologia de medição | Python, engine cabt, replicatas com IC 95%, teste de Welch | Pokémon TCG AI Battle Challenge (trilha Strategy, encerrada em 13/09/2026): 37 pp de vitória atribuídos ao agente pertenciam às cartas; sem política dos dois lados, a lista sozinha vence 89,2% ± 1,2% |
 
