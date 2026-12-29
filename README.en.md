@@ -37,11 +37,11 @@
 | Project | Area | Result |
 |---|---|---|
 | [Master's Dissertation (collaboration with ATLAS/CERN)](https://github.com/fernandopmarciano/Portfolio/blob/main/dissertacao-mestrado/README.en.md) | Semi-supervised learning / Particle physics | "Semi-supervised learning for offline filtering in a low-resolution region of a finely segmented calorimeter" |
-| [Market Forecast](https://github.com/fernandopmarciano/Portfolio/tree/main/market-forecast) | Time series / Finance | Under re-evaluation |
+| [Market Forecast](https://github.com/fernandopmarciano/Portfolio/blob/main/market-forecast/README.en.md) | Time series / Finance | No signal for the daily direction of BOVA11: in the trading day, 50.09% ± 0.71% in the test and 49.13% ± 0.83% in validation, below the fixed bet (51.23% and 52.33%); mean ± standard deviation of 5 trainings |
 | [Fraud Detection](https://github.com/fernandopmarciano/Portfolio/blob/main/fraud-detection/README.en.md) | Imbalanced classification | PR-AUC: test 0.439 ± 0.022; validation 0.508 ± 0.013 |
 | [Logo Forgery Detection](https://github.com/fernandopmarciano/Portfolio/tree/main/logo-forgery-detection) | Computer Vision | Brand recognition: AUC-ROC 0.957 ± 0.012; Recall@1 94.22% ± 2.80% |
 | [NLP Sentiment](https://github.com/fernandopmarciano/Portfolio/tree/main/nlp-sentiment) | NLP / Finance | Accuracy: test 92.94% ± 0.88%; validation 93.52% ± 0.31%; external validation 75.20% ± 0.52% |
-| [Rocket Landing RL](https://github.com/fernandopmarciano/Portfolio/blob/main/rocket-landing-rl/README.en.md) | Reinforcement Learning | Success rate of 99.84% on 11 challenges. [Play in the browser](https://fernandopmarciano.github.io/Portfolio/rocket-landing-rl/simulador/web/) |
+| [Rocket Landing RL](https://github.com/fernandopmarciano/Portfolio/blob/main/rocket-landing-rl/README.en.md) | Reinforcement Learning | Success rate of 99.60% ± 0.24% on 11 challenges, over ten trainings. [Play in the browser](https://fernandopmarciano.github.io/Portfolio/rocket-landing-rl/simulador/web/) |
 | [Pokémon TCG Agent](https://github.com/fernandopmarciano/Portfolio/tree/main/pokemon-tcg-agent) | Agents / Measurement methodology | The deck list alone wins 89.2% of the matches |
 | [Iris Classifier](https://github.com/fernandopmarciano/Portfolio/tree/main/iris-classifier) | Multiclass classification | 10-fold accuracy: LDA and SVM with 97.50% ± 4.03% |
 
